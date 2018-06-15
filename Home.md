@@ -1,0 +1,1 @@
+Welcome to the Dart-Score-Calculator wiki!
